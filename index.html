@@ -47,9 +47,10 @@
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-copy reveal">
+          <p class="open-badge"><span class="dot" aria-hidden="true"></span>Open to Data Analyst / Power BI roles &middot; Nagpur or remote</p>
           <p class="eyebrow">Data Analyst &middot; Power BI Developer &middot; BI Analyst</p>
-          <h1>I turn raw operational data into dashboards leadership actually uses.</h1>
-          <p class="hero-sub">3 years building data systems, KPI reporting, lead-funnel analysis and end-to-end Power BI deployments, and turning sales data into insights that shape sales strategy, for retail, IP research and service-marketplace businesses in Nagpur.</p>
+          <h1>I turn raw operational data into <span class="hl">dashboards leadership actually uses.</span></h1>
+          <p class="hero-sub">3 years building data systems and Power BI dashboards for leadership, and turning sales data into insights that shape strategy.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Get in touch</a>
             <a class="btn btn-ghost" href="#experience">See my work</a>
@@ -75,7 +76,7 @@
         <div class="kpi-card" role="listitem">
           <span class="kpi-label">Process Automation</span>
           <span class="kpi-number">40<small>%</small></span>
-          <span class="kpi-sub">manual work reduced via Python</span>
+          <span class="kpi-sub">manual work reduced via Python &amp; Power Query</span>
         </div>
         <div class="kpi-card" role="listitem">
           <span class="kpi-label">Stock Analysis</span>
@@ -83,9 +84,9 @@
           <span class="kpi-sub">slow-moving stock identified</span>
         </div>
         <div class="kpi-card" role="listitem">
-          <span class="kpi-label">Scale Managed</span>
-          <span class="kpi-number">90<small>ASMs</small></span>
-          <span class="kpi-sub">across 6 RSM territories</span>
+          <span class="kpi-label">Dashboard Users</span>
+          <span class="kpi-number">96</span>
+          <span class="kpi-sub">6 RSMs + 90 ASMs (Parekh Gadgets)</span>
         </div>
       </div>
     </div>
@@ -262,11 +263,81 @@
   <section class="section" id="projects" aria-label="Projects">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="section-eyebrow">03 &mdash; Projects</span>
-        <h2>Sample builds, outside the day job.</h2>
-        <p class="section-sub">Public projects on SQL, Python, and Power BI &mdash; view the code and dashboards directly on GitHub.</p>
+        <span class="section-eyebrow">03 &mdash; Projects &amp; analyses</span>
+        <h2>Work that changed how teams decide.</h2>
+        <p class="section-sub">Real problems from my roles, shown with sample data so no company figures are made public.</p>
       </div>
 
+      <div class="bento">
+
+        <article class="tile tile-featured reveal">
+          <div>
+            <span class="tile-label">Featured case study &middot; Hoora</span>
+            <h3>Distribution Data System &amp; Management Dashboard</h3>
+            <p>An end-to-end data system for the distribution business, built from scratch &mdash; from data entry to the dashboard the CBO and senior management use.</p>
+            <div class="flow" aria-label="How the system fits together">
+              <div class="flow-node"><b>Sales portal</b><span>Data entry tool (Apps Script)</span></div>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <div class="flow-node"><b>Linked tables</b><span>Orders &middot; Vendors &middot; Payments &middot; Inventory &middot; Visits</span></div>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <div class="flow-node"><b>Power BI</b><span>Star schema &middot; DAX &middot; Service</span></div>
+            </div>
+            <dl class="csl">
+              <div><dt>Problem</dt><dd>Distribution data was scattered, so sales, dues and stock couldn't be tracked in one place.</dd></div>
+              <div><dt>What I built</dt><dd>Clean related tables, a portal for daily data entry, and a Power BI dashboard covering sales, collections, overdue dues, inventory and sales-team performance.</dd></div>
+              <div><dt>Result</dt><dd>One trusted view for leadership; insights from it helped the CBO shape sales strategy and targets.</dd></div>
+            </dl>
+            <div class="project-tags"><span class="tag tag-sm">Power BI</span><span class="tag tag-sm">Data modeling</span><span class="tag tag-sm">Google Sheets</span><span class="tag tag-sm">Apps Script</span></div>
+          </div>
+          <div>
+            <div class="tile-shot"><img src="images/proj_distribution.png" alt="Distribution performance dashboard with KPI cards, sales vs collections, sales by city and sales-team target achievement, using sample data" loading="lazy"></div>
+            <p class="tile-caption">Dashboard rebuilt with sample data &mdash; layout mirrors the real one.</p>
+          </div>
+        </article>
+
+        <article class="tile reveal">
+          <span class="tile-label">Analysis &middot; Hoora</span>
+          <h3>Lead-funnel &amp; Client Reactivation</h3>
+          <div class="tile-stat">30<small> / 50+ clients reactivated</small></div>
+          <svg class="mini" viewBox="0 0 300 70" aria-hidden="true">
+            <rect x="0" y="6" width="300" height="14" rx="3" fill="#4FD1C5"/>
+            <rect x="0" y="28" width="210" height="14" rx="3" fill="#4FD1C5" opacity=".75"/>
+            <rect x="0" y="50" width="126" height="14" rx="3" fill="#F2C811"/>
+          </svg>
+          <p>Used lead-funnel and KPI analysis to find 50+ inactive clients, then worked with Relationship Managers on targeted follow-ups.</p>
+          <div class="project-tags"><span class="tag tag-sm">Funnel analysis</span><span class="tag tag-sm">KPIs</span></div>
+        </article>
+
+        <article class="tile reveal">
+          <span class="tile-label">Analysis &middot; Hoora</span>
+          <h3>Sales &amp; Team Performance for the CBO</h3>
+          <div class="tile-stat">City &times; Rep<small> vs target</small></div>
+          <svg class="mini" viewBox="0 0 300 70" aria-hidden="true">
+            <rect x="8" y="10" width="30" height="60" fill="#4FD1C5"/><rect x="50" y="16" width="30" height="54" fill="#4FD1C5"/>
+            <rect x="92" y="22" width="30" height="48" fill="#4FD1C5"/><rect x="134" y="28" width="30" height="42" fill="#4FD1C5"/>
+            <rect x="176" y="36" width="30" height="34" fill="#F2C811"/><rect x="218" y="44" width="30" height="26" fill="#F87171"/>
+            <rect x="260" y="50" width="30" height="20" fill="#F87171"/>
+            <line x1="0" y1="20" x2="300" y2="20" stroke="#E8EAF0" stroke-dasharray="4 4" stroke-width="1"/>
+          </svg>
+          <p>Analysed sales by city and salesperson against targets, and presented insights that helped the CBO shape sales strategy and targets.</p>
+          <div class="project-tags"><span class="tag tag-sm">Power BI</span><span class="tag tag-sm">Sales analytics</span></div>
+        </article>
+
+        <article class="tile reveal">
+          <span class="tile-label">Analysis &middot; Parekh Gadgets</span>
+          <h3>Slow-moving Stock Across Territories</h3>
+          <div class="tile-stat">8<small> sales territories</small></div>
+          <svg class="mini" viewBox="0 0 300 70" aria-hidden="true">
+            <polyline points="0,14 50,18 100,22 150,30 200,42 250,52 300,62" fill="none" stroke="#F87171" stroke-width="3"/>
+            <polyline points="0,40 50,34 100,30 150,26 200,22 250,18 300,12" fill="none" stroke="#4FD1C5" stroke-width="3"/>
+          </svg>
+          <p>Product-movement analysis at stock level to flag slow-moving items by territory, so the sales team could plan clearance and re-stocking.</p>
+          <div class="project-tags"><span class="tag tag-sm">Excel</span><span class="tag tag-sm">Power BI</span></div>
+        </article>
+
+      </div>
+
+      <h3 class="subhead reveal">Practice builds on GitHub</h3>
       <div class="project-grid">
 
         <a class="project-card reveal" href="https://github.com/ashishmeshram26/Power_BI_Project/tree/main/Tourist%20guide%20project" target="_blank" rel="noopener">
